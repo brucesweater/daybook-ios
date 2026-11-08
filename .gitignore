@@ -1,0 +1,22 @@
+# Build output
+.derived/
+.derived-*/
+DerivedData/
+build/
+*.xcresult
+
+# Screenshots and test throwaways
+.artifacts/
+
+# Xcode per-user state
+xcuserdata/
+*.xcuserstate
+*.xccheckout
+*.moved-aside
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# macOS
+.DS_Store

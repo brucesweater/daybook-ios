@@ -164,3 +164,7 @@ A few decisions worth knowing about:
   `Fixtures/` and to `~/daybook-web/test/fixtures/`. `Fixtures/web-export.json` comes from `node test/make-web-export.mjs`
   in `~/daybook-web`. Each pair of copies stays identical.
 - A passing test doesn't prove it's beautiful. Look at the screenshots.
+
+## License
+
+The code is under the [GNU GPL v3](LICENSE). The app's name and icon aren't part of that license.
